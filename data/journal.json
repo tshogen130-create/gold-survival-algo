@@ -1,5 +1,13 @@
 [
  {
+  "id": "20261210-1408-0",
+  "equity": 4933.7,
+  "kind": "data",
+  "note": "Gold is at 3768.10 bid / 3770.10 ask on the Kitco page, inside today's 3753.80 to 3842.60 range, but that quote was 34 minutes old so I stayed flat with no position. Equity is 4933.70 after this hour's rent, about 16.45 days of runway.",
+  "t": "2026-12-10T14:08:17Z",
+  "text": "Quote is 34 minutes old: market closed or feed stalled. No new trades this hour."
+ },
+ {
   "id": "20261210-1308-0",
   "equity": 4946.17,
   "kind": "exit",
