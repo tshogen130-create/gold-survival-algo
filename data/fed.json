@@ -1,0 +1,86 @@
+{
+ "range": "4.00% to 4.25%",
+ "last_decision": {
+  "date": "2026-12-09",
+  "action": "Raised 0.25 percentage point",
+  "text": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+  "vote": "12-0",
+  "time": "2:00 p.m. EST",
+  "source": "Federal Reserve statement",
+  "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+ },
+ "projections": {
+  "text": "Most officials now expect two or three more quarter-point increases in 2027; all but one place the 2027 midpoint between 4.5% and 5%.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-rates-4-4-200337660.html",
+  "date": "2026-12-09"
+ },
+ "next_meeting": "2027-01-27",
+ "calendar": [
+  {
+   "days": "Jan 26-27, 2027",
+   "decision": "2027-01-27",
+   "note": ""
+  },
+  {
+   "days": "Mar 16-17, 2027",
+   "decision": "2027-03-17",
+   "note": "projections"
+  },
+  {
+   "days": "Apr 27-28, 2027",
+   "decision": "2027-04-28",
+   "note": ""
+  },
+  {
+   "days": "Jun 8-9, 2027",
+   "decision": "2027-06-09",
+   "note": "projections"
+  },
+  {
+   "days": "Jul 27-28, 2027",
+   "decision": "2027-07-28",
+   "note": ""
+  },
+  {
+   "days": "Sep 14-15, 2027",
+   "decision": "2027-09-15",
+   "note": "projections"
+  },
+  {
+   "days": "Oct 26-27, 2027",
+   "decision": "2027-10-27",
+   "note": "strategy meeting"
+  },
+  {
+   "days": "Nov 16-17, 2027",
+   "decision": "2027-11-17",
+   "note": "projections"
+  }
+ ],
+ "calendar_source": {
+  "source": "Federal Reserve FOMC calendar (2027 dates tentative until confirmed at the preceding meeting)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ "reads": [
+  {
+   "source": "Yahoo Finance, citing CME FedWatch",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-rates-4-4-200337660.html",
+   "date": "2026-12-09",
+   "text": "67% probability of a quarter-point increase at the January 26-27 meeting (reported after the December 9 decision)."
+  },
+  {
+   "source": "rateprobability.com, OIS-implied",
+   "url": "https://rateprobability.com/fed",
+   "date": "2026-12-10",
+   "text": "Jan 27, 2027: 74.0% hike probability, implied rate 4.31% (+18.5 bp). Mar 17, 2027: 65.2%, 4.47%. (Data as of 00:00 Dec 10; the page's own chart shows a different split.)"
+  },
+  {
+   "source": "Kalshi prediction market",
+   "url": "https://kalshi.com/economics/fed-rate-odds",
+   "date": "2026-12-09",
+   "text": "Jan 27, 2027: hike 25bp 60%, hold 39%, hike >25bp 3%, cut 25bp 2%, cut >25bp 1% (12:30 pm ET, before the 2:00 pm decision)."
+  }
+ ],
+ "checked_utc": "2026-12-10T09:51:00Z"
+}

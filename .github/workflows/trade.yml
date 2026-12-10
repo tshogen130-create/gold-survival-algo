@@ -1,0 +1,45 @@
+name: Gold survival trader
+
+# One check every 10 minutes, 06:00-21:59 UTC, Monday to Friday (covers 07:00-21:59 London all year).
+# GitHub can start scheduled runs a few minutes late; the engine replays the price path since its last run,
+# so a late run still books stops and the 16:00 New York exit at the right time and price.
+on:
+  schedule:
+    - cron: "3-59/10 6-21 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: gold-survival-trader
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run one check
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 engine/run.py
+
+      - name: Save the record
+        run: |
+          git config user.name "gold-survival-trader"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
+          git commit -q -m "Check $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          echo "Could not push the record"; exit 1
+
+      - name: Self-destruct (the account hit zero, so the schedule switches off)
+        if: hashFiles('data/DESTROYED') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow disable "${{ github.workflow }}" --repo "${{ github.repository }}"

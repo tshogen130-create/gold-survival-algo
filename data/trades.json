@@ -1,0 +1,16 @@
+[
+ {
+  "closed": "2026-12-10T13:08:26Z",
+  "demo": true,
+  "entry": 3777.68,
+  "exit": 3779.62,
+  "id": "D001",
+  "opened": "2026-12-10T12:28:13Z",
+  "oz": 0.1,
+  "pnl": 0.19,
+  "r": 0.18,
+  "reason": "demo trade: closed at the planned check",
+  "side": "long",
+  "stop": 3767.68
+ }
+]

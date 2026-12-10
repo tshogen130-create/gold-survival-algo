@@ -1,0 +1,46 @@
+{
+ "cash": 4946.169166666667,
+ "day": {
+  "date": "2026-12-10",
+  "decided": true,
+  "decision": {
+   "t": "2026-12-10T11:08:10Z",
+   "verdict": "missed"
+  },
+  "m_hi": null,
+  "m_lo": null,
+  "open": null,
+  "prev_hi": 3842.6,
+  "prev_lo": 3753.8,
+  "traded": false
+ },
+ "demo_count": 1,
+ "demo_order": null,
+ "equity": 4946.17,
+ "last_quote": {
+  "ask": 3780.8,
+  "bid": 3778.8,
+  "high": 3842.6,
+  "low": 3753.8,
+  "mid": 3779.8,
+  "quote_time_utc": "2026-12-10T12:59:00Z",
+  "source": "Kitco page"
+ },
+ "last_run_utc": "2026-12-10T13:08:26Z",
+ "next_check_utc": "2026-12-10T14:07:00Z",
+ "peak_equity": 4991.17,
+ "position": null,
+ "realized_pnl": 0.19,
+ "rent_paid_through": "2026-12-10T13:08:26Z",
+ "rent_per_day": 300,
+ "rent_total": 54.02083333333333,
+ "runs": 9,
+ "schedule_minute": 7,
+ "start_capital": 5000,
+ "started_utc": "2026-12-10T08:49:08Z",
+ "status": "alive",
+ "trades": 1,
+ "unrealized_pnl": 0,
+ "wins": 1,
+ "cadence_min": 10
+}

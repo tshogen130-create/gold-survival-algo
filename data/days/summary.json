@@ -1,0 +1,19 @@
+[
+ {
+  "date": "2026-12-10",
+  "runs": 9,
+  "live": 3,
+  "pnl": 0.19,
+  "n_trades": 1,
+  "rent_start": 0.0,
+  "open": null,
+  "m_hi": null,
+  "m_lo": null,
+  "decision": {
+   "t": "2026-12-10T11:08:10Z",
+   "verdict": "missed"
+  },
+  "equity": 4946.17,
+  "rent": 54.02
+ }
+]
