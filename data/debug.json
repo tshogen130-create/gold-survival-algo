@@ -1,0 +1,1 @@
+{"run_utc":"2026-12-11T07:48:34Z","spot":{"price":3691.97998,"as_of":"2026-12-11T07:47:54Z","status":"fresh","age_seconds":23,"stale":false,"source":"upstream"},"intraday":{"count":360,"interval_seconds":300,"status":"fresh","last":["2026-12-11T07:45:16Z",3685.860107]}}
