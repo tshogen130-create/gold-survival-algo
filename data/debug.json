@@ -1,1 +1,1 @@
-{"run_utc":"2026-12-16T02:03:36Z","spot":{"price":3686.540039,"as_of":"2026-12-16T02:02:34Z","status":"fresh","age_seconds":45,"stale":false,"source":"upstream"},"intraday":{"count":360,"interval_seconds":300,"status":"fresh","last":["2026-12-16T02:00:18Z",3685.709961]}}
+{"run_utc":"2026-12-16T16:53:57Z","spot":{"price":3622.429932,"as_of":"2026-12-16T16:53:35Z","status":"fresh","age_seconds":18,"stale":false,"source":"upstream"},"intraday":{"count":360,"interval_seconds":300,"status":"fresh","last":["2026-12-16T16:50:16Z",3618.459961]}}
